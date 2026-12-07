@@ -13,6 +13,15 @@ Skill для AI-агентов. Переписывает любое предло
 
 Главное правило: скилл не выдумывает цитаты клиентов, цифры, сроки и гарантии. Чего нет, то помечается `[ВСТАВИТЬ]` и уходит вопросом владельцу.
 
+## Поставить за 2 минуты, без кода
+
+1. Скачай [sexy-offerist.zip](https://github.com/NeuroLaunch-AI/sexy-offerist/releases/latest/download/sexy-offerist.zip). Архив не распаковывай.
+2. В Claude.ai открой **Settings → Capabilities** и включи **Code execution and file creation** (в новом меню **Create and edit files**).
+3. Открой **[Customize → Skills](https://claude.ai/customize/skills)**, нажми **+**, затем **+ Create skill → Upload a skill** и выбери ZIP.
+4. В новом чате напиши: «Перепиши мой оффер языком клиента: [вставь текст]».
+
+Работает на бесплатном тарифе Claude. Нет Claude: открой `SKILL.md`, скопируй текст без блока между `---` в инструкции проекта ChatGPT.
+
 ## Установка
 
 ### Claude Code
@@ -31,9 +40,7 @@ cp SKILL.md ~/.claude/skills/sexy-offerist/
 
 ### Claude.ai (веб-интерфейс)
 
-1. Скачай репозиторий как ZIP.
-2. Зайди в Claude.ai, открой **Settings → Skills**.
-3. Нажми **Upload skill** и выбери ZIP.
+Смотри «Поставить за 2 минуты» выше. Нужен именно `sexy-offerist.zip` из релиза: архив кнопки «Download ZIP» Claude.ai не примет, у папки внутри другое имя.
 
 ### ChatGPT и другие модели
 
@@ -73,3 +80,9 @@ cp SKILL.md ~/.claude/skills/sexy-offerist/
 ## Лицензия
 
 MIT
+
+## Автор
+
+Иван Суранов. Реклама до заявок на мне, всё остальное делают ИИ-помощники. Как это устроено изнутри, показываю в канале [@NeuroLaunch_AI](https://t.me/NeuroLaunch_AI).
+
+🎁 Это один из 7 ИИ-помощников под ёлку. Остальные забирай в боте: [@NeuroLauncherBot](https://t.me/NeuroLauncherBot?start=gift_gh_sexy_offerist).
