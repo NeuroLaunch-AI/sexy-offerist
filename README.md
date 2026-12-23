@@ -17,10 +17,10 @@ Skill для AI-агентов. Переписывает любое предло
 
 1. Скачай [sexy-offerist.zip](https://github.com/NeuroLaunch-AI/sexy-offerist/releases/latest/download/sexy-offerist.zip). Архив не распаковывай.
 2. В Claude.ai открой **Settings → Capabilities** и включи **Code execution and file creation** (в новом меню **Create and edit files**).
-3. Открой **[Customize → Skills](https://claude.ai/customize/skills)**, нажми **+**, затем **+ Create skill → Upload a skill** и выбери ZIP.
-4. В новом чате напиши: «Перепиши мой оффер языком клиента: [вставь текст]».
+3. Открой **[Plugins](https://claude.ai/plugins)**, нажми **Add → Upload plugin** и выбери ZIP. Если в меню вместо Plugins стоит Customize: **Customize → Skills → + → Create skill → Upload a skill**. [Справка Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+4. В новом чате напиши: "Перепиши мой оффер языком клиента: [вставь текст]".
 
-Работает на бесплатном тарифе Claude. Нет Claude: открой `SKILL.md`, скопируй текст без блока между `---` в инструкции проекта ChatGPT.
+Работает на бесплатном тарифе Claude. Нет Claude: приложи `SKILL.md` файлом в проект ChatGPT и напиши в инструкциях: "Работай по файлу SKILL.md".
 
 ## Установка
 
@@ -40,11 +40,11 @@ cp SKILL.md ~/.claude/skills/sexy-offerist/
 
 ### Claude.ai (веб-интерфейс)
 
-Смотри «Поставить за 2 минуты» выше. Нужен именно `sexy-offerist.zip` из релиза: архив кнопки «Download ZIP» Claude.ai не примет, у папки внутри другое имя.
+Смотри "Поставить за 2 минуты" выше. Нужен именно `sexy-offerist.zip` из релиза: архив кнопки "Download ZIP" Claude.ai не примет, у папки внутри другое имя.
 
 ### ChatGPT и другие модели
 
-Скопируй содержимое SKILL.md (без блока между `---` в начале) в инструкции проекта или своего GPT.
+Приложи `SKILL.md` файлом в проект ChatGPT или в знания своего GPT и напиши в инструкциях: "Работай по файлу SKILL.md".
 
 ## Использование
 
@@ -55,7 +55,7 @@ cp SKILL.md ~/.claude/skills/sexy-offerist/
 Или напрямую:
 
 ```
-Перепиши оффер языком клиента. Это объявление в Telegram Ads для канала психолога: [текст]
+Перепиши оффер языком клиента. Это объявление в Директе для психолога: [текст]
 ```
 
 Лучший результат, если приложить дословные слова клиентов: переписки, отзывы, расшифровки созвонов.
